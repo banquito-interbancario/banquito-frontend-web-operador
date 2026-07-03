@@ -28,4 +28,4 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: ghcr.io/banco-banquito/operador-frontend:latest
+          tags: ghcr.io/banquito-interbancario/operador-frontend:latest
